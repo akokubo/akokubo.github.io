@@ -5,7 +5,7 @@ permalink: "/contact/"
 header:
     image_fullwidth: "header_unsplash_03.jpg"
 ---
-![研究]({{ site.urlimg }}/kabushima.jpg)
+![蕪島]({{ site.urlimg }}/kabushima.jpg)
 
 〒031-8501 青森県八戸市妙字大開88-1  
 八戸工業大学 工学部 工学科 システム情報工学コース  
@@ -16,5 +16,5 @@ e-mail: kokubo@hi-tech.ac.jp
 Atsushi Kokubo, Ph.D.,  
 Dept. of Eng., Hachinohe Inst. of Tech.,  
 88-1 Ohbiraki, Myo, Hachinohe, Aomori 031-8501, Japan.  
-TEL:+81-178-25-8111(Hachinohe Inst. of Tech.)  
+TEL: +81-178-25-8111 (Hachinohe Inst. of Tech.)  
 e-mail: kokubo@hi-tech.ac.jp

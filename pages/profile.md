@@ -14,6 +14,8 @@ header:
 ![Atsushi Kokubo's portrait]({{ site.url }}/images/kokubo.jpg)
 
 ## 専門
+* LLM・生成AI応用（RAG・物語生成・対話システム）
+* 地域課題解決・防犯支援（シビックテック）
 * Web開発
 * 色再現技術
 * 物理学: 原子核・素粒子理論

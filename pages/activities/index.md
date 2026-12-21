@@ -28,11 +28,11 @@ Google Geminiで試作
 * 2026年: 留学生対応多言語間チャットシステム「パダウと桜」
 ![多言語間チャットシステム]({{ site.url }}/images/padauk_and_sakura.webp)
 
-* 2025年度: 卒業研究（LLMアプリ開発）
-![卒業研究（LLMアプリ開発）]({{ site.url }}/images/graduation_researches_for_2025.webp)
-
 * 2026年: 教育用にELIZAの日本語化と動作原理の可視化
 ![教育用にELIZAの日本語化と動作原理の可視化]({{ site.url }}/images/japanized_eliza.webp)
+
+* 2025年度: 卒業研究（LLMアプリ開発）
+![卒業研究（LLMアプリ開発）]({{ site.url }}/images/graduation_researches_for_2025.webp)
 
 * 2025年度: LLMアプリ開発教材の作成（学部、大学院の少人数授業用）
 ![LLMアプリ開発教材の作成]({{ site.url }}/images/materials_for_llm_application_development.webp)
@@ -59,7 +59,7 @@ Google Geminiで試作
 ![Web 3D全天球パノラマビューアーの開発]({{ site.url }}/images/theta_viewer.webp)
 
 * 2010年頃: 触（さわ）れる絵画の研究
-![「触（さわ）れる絵画の研究]({{ site.url }}/images/touch_arts.webp)
+![触（さわ）れる絵画の研究]({{ site.url }}/images/touch_arts.webp)
 
 * 2010年頃: 青森大学ソフトウェア情報学部まちづくり工房「デジタル青森」の開発と活用
 ![「デジタル青森」の開発と活用]({{ site.url }}/images/contents_of_digital_aomori.webp)
