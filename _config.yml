@@ -14,7 +14,7 @@ title: '小久保温のGitHub Pages'
 slogan: 'りさんかされたたましい: ふぃじっくす こんぴゅーた えすえふ すぴりちゅある まいんど'
 
 # The description is used on homepage and in the footer to quickly describe your website. Use a maximum of 150 characters for SEO-purposes.
-description: '小久保 温 (こくぼ・あつし / Atushi KOKUBO)のGitHub Pages'
+description: '小久保 温 (こくぼ・あつし / Atsushi KOKUBO)のGitHub Pages'
 
 # The credits show up in the includes/_footer.html – It would be nice of you to leave a link to Phlow or Feeling Responsive as a thank you :)
 # credits: '<p>Created with &hearts; by <a href="http://phlow.de/">Phlow</a> with <a href="http://jekyllrb.com/" target="_blank">Jekyll</a> based on <a href="http://phlow.github.io/feeling-responsive/">Feeling Responsive</a>.</p>'
@@ -46,9 +46,8 @@ urlimg: '/images/'
 logo: "logo.png"
 
 
-# Gems
-gems:
-    - jekyll-asciidoc
+# Plugins
+plugins:
     - jekyll-gist
     - jekyll-paginate
 
@@ -77,6 +76,9 @@ exclude:
     - LICENSE
     - README.md
     - INSTALL.md
+    - AGENTS.md
+    - diaries
+    - jekyll-theme-feeling-responsive.gemspec
 
 
 # The language setting is used in /includes/header.html for html-settings
@@ -214,7 +216,7 @@ socialmedia:
 
 sass:
     sass_dir: _sass
-    style: :compressed
+    style: compressed
 
 
 
@@ -228,7 +230,6 @@ sass:
 #
 # used in _includes/footer_scripts
 
-google_analytics_tracking_id: UA-69522319-1
 google_analytics4_tracking_id: G-CGP2PPMG84
 
 
@@ -264,7 +265,6 @@ google_analytics4_tracking_id: G-CGP2PPMG84
 
 asciidoctor-enabled: false
 asciidoctor:
-    description: testtewtetrue
     attributes:
         source-highlighter: coderay
         coderay-css: style

@@ -4,3 +4,5 @@ _site
 .ruby-version
 .jekyll-metadata
 .jekyll-cache
+/diaries
+AGENTS.md
