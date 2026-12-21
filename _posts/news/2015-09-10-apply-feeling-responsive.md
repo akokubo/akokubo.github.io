@@ -11,4 +11,4 @@ tags:
     - post
 ---
 
-サイトに[Feeling Responsive](http://phlow.github.io/feeling-responsive/)テンプレートを適用。
+サイトに[Feeling Responsive](https://phlow.github.io/feeling-responsive/)テンプレートを適用。

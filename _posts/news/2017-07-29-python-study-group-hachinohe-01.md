@@ -23,4 +23,4 @@ image:
 
 * [Python勉強会@HACHINOHE](/python-study-group-hachinohe/)
 
-<img src="{{ site.url }}/images/python-study-group-hachinohe-01.jpg" alt="Python勉強会@HACHINOHE第1回">
+<img src="{{ site.urlimg }}python-study-group-hachinohe-01.jpg" alt="Python勉強会@HACHINOHE第1回">

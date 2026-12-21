@@ -6,4 +6,4 @@ https://akokubo.github.io/
 ```sh
 bundle exec jekyll serve --config _config.yml,_config_dev.yml
 ```
-ブラウザで http://127.0.0.1:4000/
+ブラウザで http://localhost:4000/

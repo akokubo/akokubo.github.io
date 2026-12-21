@@ -8,10 +8,10 @@
   class: icon-youtube
   title: "授業や研究の動画とか"
 
-- name: Twitter
-  url: https://twitter.com/akokubo
+- name: X
+  url: https://x.com/akokubo
   class: icon-twitter
-  title: "Twitterでこくぼあつしの今を"
+  title: "Xでこくぼあつしの今を"
 
 # - name: Mixcloud
 #   url: http://www.mixcloud.com/phlow/

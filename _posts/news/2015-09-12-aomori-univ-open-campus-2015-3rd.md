@@ -14,7 +14,7 @@ image:
     caption: 2015年第3回オープンキャンパス
 ---
 
-<img src="{{ site.url }}/images/homepage-opencampus-2015-3rd.jpg" alt="">
+<img src="{{ site.urlimg }}homepage-opencampus-2015-3rd.jpg" alt="">
 
 今日は青森大学の2015年第3回のオープンキャンパスでした。
 

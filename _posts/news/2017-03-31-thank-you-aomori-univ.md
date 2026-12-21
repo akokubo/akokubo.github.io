@@ -37,4 +37,4 @@ image:
 
 【Facebookの投稿より転載】
 
-<img src="{{ site.url }}/images/aorin-clearfile.jpg" alt="あおりんクリアファイル">
+<img src="{{ site.urlimg }}aorin-clearfile.jpg" alt="あおりんクリアファイル">

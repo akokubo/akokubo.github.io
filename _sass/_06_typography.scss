@@ -63,6 +63,7 @@ p a,
 article a {
     font-weight: bold;
     border-bottom: 1px dotted;
+    overflow-wrap: anywhere;
 }
 p a:hover,
 article a:hover {

@@ -6,12 +6,12 @@ header:
     image_fullwidth: "header_unsplash_03.jpg"
 ---
 
-![ChatGPTとGeminiによる自己紹介]({{ site.url }}/images/atsushi_kokubo_profile_card.webp)
+![ChatGPTとGeminiによる自己紹介]({{ site.urlimg }}atsushi_kokubo_profile_card.webp)
 
 小久保 温 (こくぼ あつし) 博士(理学) / Atsushi Kokubo, Ph.D.  
 1968年(昭和43年)2月22日生
 
-![Atsushi Kokubo's portrait]({{ site.url }}/images/kokubo.jpg)
+![Atsushi Kokubo's portrait]({{ site.urlimg }}kokubo.jpg)
 
 ## 専門
 * LLM・生成AI応用（RAG・物語生成・対話システム）
@@ -22,19 +22,19 @@ header:
 
 
 ## 学会・研究会
-* [日本物理学会](http://www.jps.or.jp/)
+* [日本物理学会](https://www.jps.or.jp/)
 * [情報処理学会](https://www.ipsj.or.jp/)
 * [日本社会心理学会](https://www.socialpsychology.jp/)
 * [日本デジタルゲーム学会](https://digrajapan.org/)
-* [日本脱カルト協会](http://www.jscpr.org/)
+* [日本脱カルト協会](https://www.jscpr.org/)
 
 ## 所属
 
-[八戸工業大学](http://www.hi-tech.ac.jp/) 工学部 工学科 システム情報工学コース / 工学部 [システム情報工学科](http://www.info.hi-tech.ac.jp/) / 大学院工学研究科 電子電気・情報工学専攻
+[八戸工業大学](https://www.hi-tech.ac.jp/) 工学部 工学科 システム情報工学コース / 工学部 [システム情報工学科](https://www.info.hi-tech.ac.jp/) / 大学院工学研究科 電子電気・情報工学専攻
 
-役職 教授  
+役職: 教授  
 
-Dept. of Sys. & Info. Eng., Hachinohe Inst. of Tech.
+Dept. of Eng., Hachinohe Inst. of Tech.
 
 ## 学歴
 
@@ -56,8 +56,8 @@ Dept. of Sys. & Info. Eng., Hachinohe Inst. of Tech.
 
 | 年月 | 職歴 |
 |:----|:----|
-|平成8年(1996年) 12月16日 | 郵政省 認可法人 通信・放送機構国内招へい研究者として、 東北大学 加齢医学研究所 加齢脳・神経研究部門 機能画像医学研究分野に勤務。招へい研究テーマ「マルチメディア時代の病院間通信システムの研究と仮想研究室に関する実験−通信システムの評価と脳画像データベースの開発」 |
-| 平成9年(1997年)	 4月 | 青森大学 工学部 情報システム工学科 助手 |
+| 平成8年(1996年) 12月16日 | 郵政省 認可法人 通信・放送機構 国内招へい研究者として、東北大学 加齢医学研究所 加齢脳・神経研究部門 機能画像医学研究分野に勤務。招へい研究テーマ「マルチメディア時代の病院間通信システムの研究と仮想研究室に関する実験−通信システムの評価と脳画像データベースの開発」 |
+| 平成9年(1997年) 4月 | 青森大学 工学部 情報システム工学科 助手 |
 | 平成16年(2004年) 4月 | 青森大学 ソフトウェア情報学部 ソフトウェア情報学科 講師 |
 | 平成21年(2009年) 4月 | 青森大学 ソフトウェア情報学部 ソフトウェア情報学科 准教授 |
 | 平成29年(2017年) 4月 | 八戸工業大学 工学部 システム情報工学科 教授 |
@@ -67,4 +67,4 @@ Dept. of Sys. & Info. Eng., Hachinohe Inst. of Tech.
 ## 資格
 
 * 普通自動車 第一種 免許状
-* 高等学校 教諭 専修免許状 (理科) (更新講習未受講)
+* 高等学校 教諭 専修免許状 (理科)

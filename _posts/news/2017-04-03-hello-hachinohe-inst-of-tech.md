@@ -39,4 +39,4 @@ image:
 
 【Facebookの投稿より転載】
 
-<img src="{{ site.url }}/images/hello-hachinohe-inst-of-tech.jpg" alt="八戸工業大学着任">
+<img src="{{ site.urlimg }}hello-hachinohe-inst-of-tech.jpg" alt="八戸工業大学着任">
